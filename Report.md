@@ -192,7 +192,9 @@ We wrote **29 automated JUnit 5 tests** inside src/test/java/com/ense375/simulat
 
 covering all seven required testing techniques (full details are in TESTING.md):
 
-**0**
+| Test File | Testing Techniques Covered | Tests Run | Passed | Failed |
+
+|**0**
 
 **29**
 
