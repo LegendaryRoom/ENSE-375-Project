@@ -356,12 +356,12 @@ Simulation Controller without changing any game logic.
 
 - -   -   1.  References
 
-1. P. Ammann and J. Offufl, _Introduction to Software Testing_, 2nd ed. Cambridge, U.K.: Cambridge Univ. Press, 2016.
+1. P. Ammann and J. Offutt, _Introduction to Software Testing_, 2nd ed. Cambridge, U.K.: Cambridge Univ. Press, 2016.
 2. JUnit Team, "JUnit 5 User Guide," 2026. \[Online\]. Available: [hflps://junit.org/junit5/docs/current/user-guide/](https://junit.org/junit5/docs/current/user-guide/)
 3. E. Gamma, R. Helm, R. Johnson, and J. Vlissides, _Design Patterns: Elements of Reusable Object-Oriented Software_. Reading, MA, USA: Addison-Wesley, 1994.
     - -   1.  Appendix: Build, Execution & Test Instructions Running the Game (Main.java)
 
-None
+##None
 
 mkdir -p bin
 
