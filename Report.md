@@ -108,69 +108,39 @@ We scored each option from 1 to 5 (5 = best), giving the highest weight to how e
 
 Our code is split into three clean layers inside package com.ense375.simulator:
 
-None
+## Figure 1: MVC Structure and Data Flow
 
-\+ +
+Our code is split into three clean layers inside the package `com.ense375.simulator`:
 
-| VIEW LAYER (CLI)
+```text
++-----------------------------------------------------------------------+
+|                          VIEW LAYER (CLI)                             |
+|                                                                       |
+|   Main.java  <--->  ConsoleMenuView.java                              |
+|   (Prints menus & stats; checks that user input is in valid range)    |
++-----------------------------------------------------------------------+
+                                   |
+                                   v  (Sends chosen action & event choice)
++-----------------------------------------------------------------------+
+|                    CONTROLLER & DATA LAYER                            |
+|                                                                       |
+|   SimulationController.java  <--->  EventRepository.java              |
+|                                                                       |
+|   (Runs yearly actions, checks      (Reads src/main/resources/        |
+|    gold/energy rules, applies        events.json into LifeEvent       |
+|    event choice effects)             and EventChoice objects)         |
++-----------------------------------------------------------------------+
+                                   |
+                                   v  (Updates stats & keeps them 0-100)
++-----------------------------------------------------------------------+
+|                         MODEL LAYER (DATA)                            |
+|                                                                       |
+|   PlayerState.java  |  Clan.java  |  Territory.java                   |
+|   LifeStage.java (Life Stages)  |  LifeEvent.java  |  EventChoice.java |
++-----------------------------------------------------------------------+
+```
 
-| Main.java <---> ConsoleMenuView.java
-
-|
-
-|
-
-| (Prints menus & stats; checks that user input is in valid range) |
-
-\+ +
-
-│
-
-▼ (Sends chosen action & event choice)
-
-\+ +
-
-| CONTROLLER & DATA LAYER
-
-| SimulationController.java <---> EventRepository.java
-
-| (Runs yearly actions, checks (Reads src/main/resources/
-
-| gold/energy rules, applies events.json into LifeEvent
-
-| event choice effects) and EventChoice objects)
-
-|
-
-|
-
-|
-
-|
-
-|
-
-\+ +
-
-│
-
-▼ (Updates stats & keeps them 0..100)
-
-\+ +
-
-| MODEL LAYER (DATA)
-
-| PlayerState.java | Clan.java | Territory.java
-
-|
-
-|
-
-| LifeStage.java (Life Stages) | LifeEvent.java | EventChoice |
-
-\+ +
-
-_Figure 1: MVC Structure and Data Flow for Life and Territory Simulator._
+*Figure 1: MVC structure and data flow for Life and Territory Simulator.*
 
 | **File / Class** | **MVC Layer** | **What It Does** | **How We Tested It** |
 | --- | --- | --- | --- |
@@ -192,79 +162,17 @@ We wrote **29 automated JUnit 5 tests** inside src/test/java/com/ense375/simulat
 
 covering all seven required testing techniques (full details are in TESTING.md):
 
+## Table 3: JUnit 5 Automated Test Results
+
 | Test File | Testing Techniques Covered | Tests Run | Passed | Failed |
+| --- | --- | :---: | :---: | :---: |
+| `PathAndDataFlowTest.java` | Basis Path Testing (all 10 paths) & Data-Flow Testing | 11 | 11 | 0 |
+| `IntegrationTest.java` | Integration Testing (`EventRepository` + `Controller` + `Model`) | 2 | 2 | 0 |
+| `BoundaryAndEquivalenceTest.java` | Boundary Value Analysis (`[0, 100]`, age limits) & Equivalence Partitioning | 6 | 6 | 0 |
+| `DecisionTableTest.java` | Decision Table Testing (`DT-Rule 1` to `DT-Rule 6`) | 6 | 6 | 0 |
+| `StateAndUseCaseTest.java` | State Transition Testing (`ST-01`, `ST-02`) & Use Case Testing (`UC-01`, `UC-02`) | 4 | 4 | 0 |
+| **Total** | **All 7 required ENSE 375 testing methods** | **29** | **29** | **0** |
 
-|**0**
-
-**29**
-
-**29**
-
-**All 7 Required ENSE 375 Testing Methods**
-
-**Total**
-
-0
-
-4
-
-StateAndUseCaseTest.java
-
-0
-
-6
-
-Decision Table Testing (DT-Rule 6
-
-1 to DT-Rule 6)
-
-State Transition Testing (ST-01, 4
-
-ST-02) & Use Case Testing (UC-01, UC-02)
-
-DecisionTableTest.java
-
-0
-
-6
-
-6
-
-BoundaryAndEquivalenceTe
-
-st.java
-
-0
-
-2
-
-2
-
-Integration Testing (EventRepository + Controller + Model
-
-Boundary Value Analysis (\[0, 100\], Age limits) & Equivalence Partitioning
-
-IntegrationTest.java
-
-0
-
-11
-
-11
-
-Basis Path Testing (all 10 paths) & Data-Flow Testing
-
-**Failed**
-
-**Passed**
-
-**Tests Run**
-
-**Testing Techniques Covered**
-
-**Test File**
-
-PathAndDataFlowTest.java
 
 - -   1.  Limitations
             1. **Text-Only Interface:** The game runs in a console window without graphics or mouse controls.
