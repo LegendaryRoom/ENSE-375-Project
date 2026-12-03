@@ -140,8 +140,8 @@ The full test plan (equivalence classes, boundary values, decision rules, state 
 
 | Name | Main responsibilities |
 | --- | --- |
-| David Tandia James-Nwokocha | `SimulationController`, JSON loader, path/data flow and decision table tests, TESTING.md |
-| Chiemego Nwokolo | Model classes (`PlayerState`, `Clan`, `Territory`, `LifeStage`), boundary/equivalence and state/use case tests |
-| Ikechukwu Ogowuihe | `ConsoleMenuView`, `Main`, integration tests, REPORT.md review |
+| David Tandia James-Nwokocha | `SimulationController`, JSON loader, path/data flow and decision table tests |
+| Ikechukwu Ogowuihe | Model classes (`PlayerState`, `Clan`, `Territory`, `LifeStage`), boundary/equivalence and state/use case tests,  TESTING.md |
+| Chiemego Nwokolo | `ConsoleMenuView`, `Main`, integration tests, REPORT.md review |
 
 *ENSE 375 – Software Testing and Validation, University of Regina, Fall 2026.*
