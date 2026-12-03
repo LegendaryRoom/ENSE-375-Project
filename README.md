@@ -127,7 +127,7 @@ Expected: `Tests run: 29, Failures: 0, Errors: 0, Skipped: 0` and `BUILD SUCCESS
 | `StateAndUseCaseTest.java` | State transition testing (ST-01, ST-02), use case testing (UC-01, UC-02) | 4 | 4 |
 | **Total** | | **29** | **29** |
 
-The full test plan (equivalence classes, boundary values, decision rules, state transitions, use cases, paths and du-pairs) is in **[TESTING.md](TESTING.md)**.
+The full test plan (equivalence classes, boundary values, decision rules, state transitions, use cases, paths and du-pairs) is in **[TESTING.md](Testing.md)**.
 
 ## Documentation
 
