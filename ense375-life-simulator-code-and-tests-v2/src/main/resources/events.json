@@ -1,0 +1,83 @@
+[
+  {
+    "id": "EVT_01",
+    "title": "Border Trade Caravan",
+    "description": "Merchants from neighboring clans request safe passage through your territory.",
+    "minAge": 18,
+    "maxAge": 65,
+    "choices": [
+      {
+        "label": "Levy standard customs tariff",
+        "minTreasuryRequired": 0,
+        "treasuryDelta": 20,
+        "energyDelta": -5,
+        "reputationDelta": 2,
+        "unrestDelta": 2,
+        "outcomeSummary": "Tariffs enriched the treasury while keeping trade orderly."
+      },
+      {
+        "label": "Grant tax-free passage to build goodwill",
+        "minTreasuryRequired": 0,
+        "treasuryDelta": 0,
+        "energyDelta": -5,
+        "reputationDelta": 10,
+        "unrestDelta": -5,
+        "outcomeSummary": "Your generosity spread across the territories."
+      }
+    ]
+  },
+  {
+    "id": "EVT_02",
+    "title": "Seasonal River Flooding",
+    "description": "Heavy rains threaten the lower agricultural terraces.",
+    "minAge": 18,
+    "maxAge": 65,
+    "choices": [
+      {
+        "label": "Fund emergency dike repairs",
+        "minTreasuryRequired": 20,
+        "treasuryDelta": -20,
+        "energyDelta": -10,
+        "reputationDelta": 8,
+        "unrestDelta": -6,
+        "outcomeSummary": "The crops were saved and citizens praised your swift response."
+      },
+      {
+        "label": "Conserve gold and ration stored grain",
+        "minTreasuryRequired": 0,
+        "treasuryDelta": 0,
+        "energyDelta": -2,
+        "reputationDelta": -6,
+        "unrestDelta": 10,
+        "outcomeSummary": "Treasury remained intact, though farmers grumbled over crop losses."
+      }
+    ]
+  },
+  {
+    "id": "EVT_03",
+    "title": "Council of Elders Audit",
+    "description": "Senior adjudicators review your stewardship records and civic stability.",
+    "minAge": 22,
+    "maxAge": 65,
+    "choices": [
+      {
+        "label": "Present transparent ledger and donate to archives",
+        "minTreasuryRequired": 15,
+        "treasuryDelta": -15,
+        "energyDelta": -5,
+        "reputationDelta": 12,
+        "unrestDelta": -4,
+        "outcomeSummary": "The Council commended your integrity and governance."
+      },
+      {
+        "label": "Submit minimal report and rest",
+        "minTreasuryRequired": 0,
+        "treasuryDelta": 0,
+        "energyDelta": 5,
+        "reputationDelta": -2,
+        "unrestDelta": 2,
+        "outcomeSummary": "You conserved energy with a routine administrative filing."
+      }
+    ]
+  }
+]
