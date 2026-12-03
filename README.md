@@ -131,7 +131,7 @@ The full test plan (equivalence classes, boundary values, decision rules, state 
 
 ## Documentation
 
-- **[REPORT.md](REPORT.md):** problem definition, requirements and constraints, design options, final design, teamwork and project management.
+- **[REPORT.md](Report.md):** problem definition, requirements and constraints, design options, final design, teamwork and project management.
 - **[TESTING.md](Testing.md):** test plan and test case details.
 
 ---
