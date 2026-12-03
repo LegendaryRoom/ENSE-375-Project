@@ -154,46 +154,22 @@ _Table 6. Decision table for annual actions_
 
 Figure 1 shows the life-stage state machine. A steward advances through the active stages as they age, and can reach a game-over state from any active stage if unrest, reputation or energy crosses its limit (see BVA-02 and BVA-03).
 
-_Active stages_
+```mermaid
+flowchart TB
+    subgraph Active["Active stages"]
+        A["<b>APPRENTICE</b><br/>Ages 18–24"]
+        S["<b>STEWARD</b><br/>Ages 25–49"]
+        E["<b>ELDER</b><br/>Ages 50–64"]
+        A -->|age reaches 25| S
+        S -->|age reaches 50| E
+    end
+    E -->|age reaches 65| R["<b>RETIRED</b><br/>Age 65 – Victory"]
+    S -->|unrest reaches 100<br/>or reputation falls to 0| X["<b>EXILED</b><br/>Game over"]
+    E -->|energy falls to 0| F["<b>FALLEN</b><br/>Game over"]
+    style Active stroke-dasharray: 5 5
+```
 
-**APPRENTICE**
-
-Ages 18–24
-
-**STEWARD**
-
-Ages 25–49
-
-**ELDER**
-
-Ages 50–64
-
-**RETIRED**
-
-Age 65 – Victory
-
-_age reaches 25_
-
-_age reaches 50_
-
-_age reaches 65_
-
-**EXILED**
-
-Game over
-
-**FALLEN**
-
-Game over
-
-_unrest reaches 100_
-
-_or reputation falls to 0_
-
-_energy falls to 0_
-
-_Figure 1. Life-stage state transition diagram_
-
+*Figure 1. Life-stage state transition diagram*
 - **ST-01 (testHappyPathLifecycleTransitions):** confirms that a healthy steward advances in order from APPRENTICE → STEWARD (age 25) → ELDER (age 50) → RETIRED
 
 (age 65) and stops cleanly at retirement.
