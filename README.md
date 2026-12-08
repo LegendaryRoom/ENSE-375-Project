@@ -144,4 +144,7 @@ The full test plan (equivalence classes, boundary values, decision rules, state 
 | Ikechukwu Ogowuihe | Model classes (`PlayerState`, `Clan`, `Territory`, `LifeStage`), boundary/equivalence and state/use case tests,  TESTING.md |
 | Chiemego Nwokolo | `ConsoleMenuView`, `Main`, integration tests, REPORT.md review |
 
+##ProjectVideoLink
+[Watch video here] (https://youtu.be/VRA3sjEr63s)
+
 *ENSE 375 – Software Testing and Validation, University of Regina, Fall 2026.*
